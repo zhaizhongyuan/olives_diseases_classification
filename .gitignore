@@ -1,0 +1,4 @@
+# Data / outputs
+*.jsonl
+*.csv
+outputs/

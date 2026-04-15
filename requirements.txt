@@ -1,0 +1,8 @@
+torch
+torchvision
+datasets
+pandas
+scikit-learn
+pillow
+tqdm
+wandb
