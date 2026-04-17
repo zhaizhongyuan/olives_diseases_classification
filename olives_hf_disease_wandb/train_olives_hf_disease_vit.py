@@ -23,7 +23,7 @@ from torchvision.transforms import InterpolationMode
 from torchvision.transforms import v2 as T
 from tqdm.auto import tqdm
 
-from common_vit import OlivesViT, OptimizerConfig, WarmupCosineScheduler, build_optimizer, count_parameters
+from olives_hf_disease_wandb.common_vit import OlivesViT, OptimizerConfig, WarmupCosineScheduler, build_optimizer, count_parameters
 
 try:
     import wandb
